@@ -1,0 +1,9 @@
+{
+  "/(site)/page": "app/(site)/page.js",
+  "/(site)/about/page": "app/(site)/about/page.js",
+  "/(site)/catalog/page": "app/(site)/catalog/page.js",
+  "/(site)/suppliers/page": "app/(site)/suppliers/page.js",
+  "/(site)/where-to-buy/page": "app/(site)/where-to-buy/page.js",
+  "/(site)/dealers/page": "app/(site)/dealers/page.js",
+  "/(site)/contacts/page": "app/(site)/contacts/page.js"
+}
